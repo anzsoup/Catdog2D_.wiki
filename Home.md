@@ -8,5 +8,7 @@ Catdog2D는 2D게임을 간편하게 제작할 수 있도록 다양한 기능을
 ## 개발
 * Twitter : [_TBKsan](https://twitter.com/_TBKsan)
 
-## 튜토리얼
-* 시작하기
+## 문서
+1. 시작하기
+2. 스크린 시스템
+3. 그래픽
