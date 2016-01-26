@@ -5,7 +5,7 @@ Catdog2D는 Windows 2D게임 어플리케이션을 간편하게 제작할 수 �
 * 기반 : [Monogame](http://www.monogame.net/)
 * 언어 : C#
 
-## 개발
+## 커뮤니티
 * Twitter : [_TBKsan](https://twitter.com/_TBKsan)
 
 ## 문서
