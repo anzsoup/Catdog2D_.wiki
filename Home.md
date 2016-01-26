@@ -1,1 +1,12 @@
 # Catdog2D
+Catdog2D는 2D게임을 간편하게 제작할 수 있도록 다양한 기능을 모아둔 프로젝트입니다. 게임 스크린 관리나 스프라이트, UI등 시간을 많이 잡아먹는 기초적인 요소들이 정의되어 있습니다.
+
+## 환경
+* 기반 : [Monogame](http://www.monogame.net/)
+* 언어 : C#
+
+## 개발
+* Twitter : [_TBKsan](https://twitter.com/_TBKsan)
+
+## 튜토리얼
+* 시작하기
