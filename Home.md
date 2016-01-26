@@ -9,7 +9,7 @@ Catdog2D는 Windows 2D게임 어플리케이션을 간편하게 제작할 수 �
 * Twitter : [_TBKsan](https://twitter.com/_TBKsan)
 
 ## 문서
-* 시작하기
+* [시작하기](https://github.com/DomaUmaru/Catdog-Engine/wiki/1.-%EC%8B%9C%EC%9E%91%ED%95%98%EA%B8%B0)
 * 스크린 시스템
 * 그래픽
 * 입력처리
