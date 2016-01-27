@@ -10,6 +10,8 @@
   * [[스크린 시스템]]
 * [[입력 처리]]
 * [[그래픽]]
+  * [[Sprite]]
+  * [[SpriteText]]
 * [[World]]
   * [[Behavior]]
   * [[BehaviorComponent]]
