@@ -17,6 +17,7 @@
   * [[SpriteText]]
 * [[World]]
   * [[Behavior]]
+  * [[Transform]]
   * [[BehaviorComponent]]
     * [[SpriteRenderer]]
     * [[Location]]
