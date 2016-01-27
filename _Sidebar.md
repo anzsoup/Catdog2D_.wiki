@@ -1,4 +1,5 @@
 # Table of Contents
+* [[Home]]
 * [[소개]]
   * [[커뮤니티 및 지원]]
 * 시작하기
