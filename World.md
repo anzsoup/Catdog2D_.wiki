@@ -44,3 +44,18 @@ namespace MyGame
 	}
 }
 ```
+
+그리고 Instantiate(Behavior) 메소드를 이용해 새로운 `Behavior`를 `World`에 추가할 수 있다.
+```C#
+public override void LoadContent() 
+{
+	base.LoadContent();
+
+	// 스크린에 World를 등록한다.
+	this.World = world;
+
+	// MyObject를 하나 생성하여 World에 추가한다.
+	Behavior myObject = new MyObject();
+	world.Instantiate(myObject);
+}
+```
