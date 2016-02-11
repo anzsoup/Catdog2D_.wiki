@@ -7,6 +7,12 @@
 
 ## Local 좌표계
 `Behavior`는 `World`좌표계에 존재하면서 자신의 Local 좌표계를 갖는다. `Up`과 `Right` 속성을 이용하여 Local 좌표계의 좌표축을 변경할 수 있다.
+
+### Up
+Y좌표축의 양의 방향
+
+### Right
+X좌표축의 양의 방향
 ```C#
 Transform.Velocity = new Vector2(0f, 10f);
 Transform.Up = new Vector2(1f, 0f);
