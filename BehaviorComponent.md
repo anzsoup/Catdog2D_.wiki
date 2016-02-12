@@ -65,3 +65,6 @@ Update 로직
 
 #### public abstract void Draw(Spritebatch spriteBatch, GameTime gameTime)
 Draw 로직
+
+#### Owner
+해당 컴포넌트를 소유하고 있는 `Behavior`를 참조할 때에는 `Owner` 속성을 이용한다.
