@@ -47,3 +47,4 @@ namespace MyGame
 // 스케일을 절반으로 축소
 empty.Transform.Scale = new Vector2(0.5f, 0.5f);
 ```
+![](https://cloud.githubusercontent.com/assets/14244903/13005444/67e345a0-d1c5-11e5-9e33-6bcc1c4d3e32.PNG)
