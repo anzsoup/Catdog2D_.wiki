@@ -30,5 +30,6 @@ namespace MyGame
 	}
 }
 ```
+![](https://cloud.githubusercontent.com/assets/14244903/13004034/50a05026-d1bc-11e5-967f-bd3a5d50ffb3.PNG)
 
 `SpriteFont`와 XNA가 문자를 출력하는 방식에 대한 자세한 설명은 이 문서에서 하지 않는다.
