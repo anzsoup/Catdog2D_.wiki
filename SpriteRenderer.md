@@ -18,14 +18,15 @@ namespace MyGame
 
 		public MyScreen()
 		{
-			// 월드 등록
 			world = new World();
-			SetWorld(world);
 		}
 
 		public override void LoadContent() 
 		{
 			base.LoadContent();
+
+			// 월드 등록
+			SetWorld(world);
 
 			EmptyObject empty = new EmptyObject();
 
