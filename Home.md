@@ -21,7 +21,6 @@
     * [[SpriteRenderer]]
     * [[Location]]
   * [[Camera]]
-  * [[Trigger]]
 * UI
   * [[Canvas]]
   * [[Stencil]]
