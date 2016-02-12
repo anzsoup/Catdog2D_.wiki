@@ -102,7 +102,7 @@ namespace MyGame
 			base.LoadContent();
 
 			// 스크린에 World를 등록한다.
-			this.World = world;
+			SetWorld(world);
 
 			// 빈 오브젝트 생성
 			EmptyObject emptyObject = new EmptyObject();
