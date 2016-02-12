@@ -41,3 +41,4 @@ sprite.Scale = new Vector2(0.5f, 0.5f);
 // 45도만큼 회전한다.
 sprite.Rotation = (float)(Math.PI / 4);
 ```
+![](https://cloud.githubusercontent.com/assets/14244903/13003329/6287a414-d1b8-11e5-8c24-8214b05078cb.PNG)
