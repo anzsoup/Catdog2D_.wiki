@@ -133,3 +133,82 @@ namespace MyGame
 	}
 }
 ```
+
+## 예제
+다음은 화면 오른쪽 끝에서 왼쪽으로 일정한 속력으로 이동하는 `Behavior`를 구현한 코드이다.
+#### GojamChan.cs
+```C#
+using CatdogEngine.Playground.Object;
+using CatdogEngine.Playground.Object.Component;
+using Microsoft.Xna.Framework;
+
+namespace MyGame
+{
+	public class GojamChan : Behavior
+	{
+		public GojamChan()
+		{
+			// 이미지를 붙이기 위한 SpriteRenderer
+			SpriteRenderer renderer = new SpriteRenderer("Gojam_Chan_00");
+			AddComponent(renderer);
+
+			// 스케일
+			Transform.Scale = new Vector2(0.5f, 0.5f);
+		}
+
+		public override void Start()
+		{
+			Transform.Velocity = new Vector2(-20f, 0f);
+		}
+
+		public override void Update(GameTime gameTime)
+		{
+			
+		}
+	}
+}
+```
+
+#### MyScreen.cs
+```C#
+using Microsoft.Xna.Framework;
+using CatdogEngine.ScreenSystem;
+using Microsoft.Xna.Framework.Graphics;
+using CatdogEngine.Playground;
+using CatdogEngine.Playground.Object;
+
+namespace MyGame
+{
+	public class MyScreen : GameScreen 
+	{
+		World world;
+
+		public MyScreen()
+		{
+			// 월드 등록
+			world = new World();
+			SetWorld(world);
+		}
+
+		public override void LoadContent() 
+		{
+			base.LoadContent();
+
+			// GojamChan을 생성하고 월드에 추가
+			Behavior gojamchan = new GojamChan();
+			gojamchan.Transform.Position = new Vector2(400f, 0f);
+			world.Instantiate(gojamchan);
+		}
+
+		public override void Update(GameTime gameTime) 
+		{
+			base.Update(gameTime);
+		}
+
+		public override void Draw(SpriteBatch spriteBatch, GameTime gameTime) 
+		{
+			
+		}
+	}
+}
+```
