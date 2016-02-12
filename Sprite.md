@@ -34,6 +34,7 @@ namespace MyGame
 	}
 }
 ```
+![](https://cloud.githubusercontent.com/assets/14244903/13003073/aeaaa2a8-d1b6-11e5-9e8d-236fef64120f.PNG)
 `Sprite`는 위치, 스케일, 회전각 등의 속성을 이용해 조작할 수 있다. 위치는 좌측상단이 기준이고 회전은 호도법을 사용하며 텍스쳐의 정중앙을 중심으로 회전한다.
 ```C#
 // 위치를 바꾸고 가로 1.5배, 세로 2배로 확대한다.
