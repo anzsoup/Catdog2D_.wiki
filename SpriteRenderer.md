@@ -2,3 +2,41 @@
 `Behavior`에 `Sprite`를 붙일 수 있는 컴포넌트이다.
 
 ## 사용
+```C#
+using Microsoft.Xna.Framework;
+using CatdogEngine.ScreenSystem;
+using Microsoft.Xna.Framework.Graphics;
+using CatdogEngine.Playground;
+using CatdogEngine.Playground.Object;
+using CatdogEngine.Playground.Object.Component;
+
+namespace MyGame
+{
+	public class MyScreen : GameScreen 
+	{
+		World world;
+
+		public MyScreen()
+		{
+			// 월드 등록
+			world = new World();
+			SetWorld(world);
+		}
+
+		public override void LoadContent() 
+		{
+			base.LoadContent();
+
+			EmptyObject empty = new EmptyObject();
+
+			// "Gojam_Chan_02"라는 이미지를 갖는 SpriteRenderer
+			SpriteRenderer renderer = new SpriteRenderer("Gojam_Chan_02");
+
+			// SpriteRenderer를 Behavior에 추가
+			empty.AddComponent(renderer);
+
+			world.Instantiate(empty);
+		}
+	}
+}
+```
