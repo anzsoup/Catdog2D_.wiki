@@ -42,3 +42,8 @@ sprite.Scale = new Vector2(0.5f, 0.5f);
 sprite.Rotation = (float)(Math.PI / 4);
 ```
 ![](https://cloud.githubusercontent.com/assets/14244903/13003329/6287a414-d1b8-11e5-8c24-8214b05078cb.PNG)
+
+### 기타 속성
+`Sprite`의 크기를 나타내는 속성은 두가지가 있다.
+* Width, Height : `Sprite`의 실제 크기. 텍스쳐의 크기와 스케일값에 의해 결정된다.
+* TextureWidth, TextureHeight : 스케일과는 무관한 실제 텍스쳐 파일의 크기.
