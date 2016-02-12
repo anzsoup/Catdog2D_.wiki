@@ -1,0 +1,42 @@
+## 개요
+`Texture2D`를 래핑한 클래스. 여러가지 상태 정보를 포함한다.
+### 그리기
+```C#
+using Microsoft.Xna.Framework;
+using CatdogEngine.ScreenSystem;
+using Microsoft.Xna.Framework.Graphics;
+using CatdogEngine.Graphics;
+
+namespace MyGame
+{
+	public class MyScreen : GameScreen 
+	{
+		Sprite sprite;
+
+		public MyScreen()
+		{
+
+		}
+
+		public override void LoadContent() 
+		{
+			base.LoadContent();
+
+			// "Gojam_Chan_01"이라는 이름을 가진 이미지로 스프라이트 생성
+			sprite = new Sprite(Content.Load<Texture2D>("Gojam_Chan_01"));
+		}
+
+		public override void Draw(SpriteBatch spriteBatch, GameTime gameTime) 
+		{
+			// 스프라이트 그리기
+			if(sprite != null) sprite.Draw(spriteBatch);
+		}
+	}
+}
+```
+`Sprite`는 위치, 스케일, 회전각 등의 속성을 이용해 조작할 수 있다. 위치는 좌측상단이 기준이고 회전은 호도법을 사용하며 텍스쳐의 정중앙을 중심으로 회전한다.
+```C#
+// 위치를 바꾸고 가로 1.5배, 세로 2배로 확대한다.
+sprite.Position = new Vector2(100f, 100f);
+sprite.Scale = new Vector2(2f, 3f);
+```
