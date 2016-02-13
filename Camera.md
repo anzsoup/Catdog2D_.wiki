@@ -1,6 +1,8 @@
 ## 개요
 모든 `World`가 하나씩 가지고 있는 `Behavior`이다. Graphics적인 의미의 그 Camera는 아니고 `World`에서 카메라의 효과를 내기 위해 만들어 놓은 것이다.
 
+각 `Behavior`는 `Camera`와의 상대적 위치에 따라 화면에 그려지는 위치가 달라진다.
+
 ## 특징
 `Camera`는 `Behavior`지만 다른 `Behavior`와 구분된 몇가지 특징을 가진다.
 * `Transform.Rotation`을 사용하지 않는다. 값이 변해도 의미가 없다.
