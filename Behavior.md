@@ -76,7 +76,7 @@ public override void OnTriggerExit(Location mine, Location other)
 }
 ```
 
-## Destroy
+## Destroy()
 자기 자신을 `World`에서 제거한다. `World.Destroy(this)`와 동일하다.
 
 ## EmptyObject
