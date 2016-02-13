@@ -14,7 +14,7 @@
 ```C#
 World world = new World();
 
-Camera myCamera = new Camera();
+Camera myCamera = new MyCamera();
 
 world.SetCamera(myCamera);
 ```
