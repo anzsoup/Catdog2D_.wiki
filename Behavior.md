@@ -76,6 +76,9 @@ public override void OnTriggerExit(Location mine, Location other)
 }
 ```
 
+## Destroy
+자기 자신을 `World`에서 제거한다. `World.Destroy(this)`와 동일하다.
+
 ## EmptyObject
 새로운 클래스로 만들어 놓을정도로 자주 사용하는 `Behavior`가 아닐경우 `EmptyObject` 인스턴스를 생성해 무명의 `Behavior`를 만들 수 있다. Start나 Update따위의 메소드는 delegate를 전달해 주는방식으로 정의한다.
 ```C#
