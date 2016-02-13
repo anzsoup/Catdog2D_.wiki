@@ -1,5 +1,5 @@
 ## 개요
-`Location`을 추가하면 해당 `Behavior`는 Trigger 이벤트를 이용할 수 있다. `Location`은 width와 height를 갖는 직사각형 영역이며 다른 `Location`과 충돌할 수 있다.
+`Location`을 추가하면 해당 `Behavior`는 Trigger 이벤트를 이용할 수 있다. `Location`은 `Width`와 `Height`를 갖는 직사각형 영역이며 다른 `Location`과 충돌할 수 있다.
 ```C#
 // width = 64, height = 32 크기를 갖는 Location
 Location location = new Location(64f, 32f);
