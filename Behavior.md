@@ -60,6 +60,9 @@ public override void OnMouseMove(int x, int y)
 }
 ```
 
+### HasSeparateInputProcess
+`Behavior`의 각 입력 콜백들은 `GameScreen`이 호출하고, `ScreenManager`의 관리를 받는다. `Instantiate`될 때 `InputManager`에 해당 `Behavior` 등록되고 `Destroy`될 때 해제된다. 이러한 관리의 대상에서 벗어나서 직접 프로그래밍 하고 싶을 때,`HasSeparateInputProcess`의 값을 `true`로 해 준다. `InputListener`의 등록과 해제를 확실히 하여 의도하지 않은 동작이 발생하지 않도록 주의해야한다.
+
 ## 트리거
 [[Location]]이라는 [[BehaviorComponent]]를 갖고있으면 트리거를 이용할 수 있다. 다른 `Location`이 자신의 `Location`과 충돌하면 트리거 이벤트가 발생하고, `OnTriggerEnter`와 `OnTriggerExit`메소드를 재정의하여 그 트리거 이벤트를 사용할 수 있다.
 ```C#
