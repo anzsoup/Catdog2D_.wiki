@@ -44,7 +44,7 @@ namespace MyGame
 
 `SpriteRenderer`뿐만 아니라 모든 컴포넌트는 `Behavior`의 `Transform`에 종속적이다.
 ```C#
-// 스케일을 절반으로 축소
+// Behavior의 스케일을 절반으로 축소하면 스프라이트의 크기도 축소된다.
 empty.Transform.Scale = new Vector2(0.5f, 0.5f);
 ```
 ![](https://cloud.githubusercontent.com/assets/14244903/13005444/67e345a0-d1c5-11e5-9e33-6bcc1c4d3e32.PNG)
