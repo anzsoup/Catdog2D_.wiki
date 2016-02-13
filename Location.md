@@ -35,7 +35,7 @@ public override void OnTriggerExit(Location mine, Location, other)
 영역 안으로 들어왔던 `Location`이 빠져나갈 때 발생한다.
 
 ### Label
-여러 `Location`들을 구분할 필요가 있을 때 사용할 수 있는 `string` 속성이다.
+여러 `Location`들을 분류할 필요가 있을 때 사용할 수 있는 `string` 속성이다.
 ```C#
 public override void OnTriggerEnter(Location mine, Location other)
 {
