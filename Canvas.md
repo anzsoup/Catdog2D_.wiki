@@ -45,3 +45,4 @@ public override void LoadContent()
 	canvas.Add(button);
 }
 ```
+![](https://cloud.githubusercontent.com/assets/14244903/13025682/be1630d2-d250-11e5-9204-208691a796f5.PNG)
