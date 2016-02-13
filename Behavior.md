@@ -21,7 +21,7 @@ namespace MyGame
 }
 ```
 ### Start
-Behavior가 Instantiate된 직후에 한번 호출되는 메소드. Behavior가 생성되고 처음 수행해야할 일을 이곳에서 프로그래밍한다. [Unity3D](https://unity3d.com/kr)에서는 MonoBehavior의 생성자를 개발자가 손댈 수 없고 엔진이 관리하지만 Catdog Engine에서는 생성자에서 처리해야할 일을 이곳에서 처리하지 않는 것을 권장한다. 즉 생성자가 필요할 땐 생성자를 사용할 것. 대표적으로는 [[BehaviorComponent]]를 추가하는 작업이 있다. BehaviorComponent에 대해서는 해당 문서에서 설명.
+Behavior가 Instantiate된 직후에 한번 호출되는 메소드. Behavior가 생성되고 처음 수행해야할 일을 이곳에서 프로그래밍한다. [Unity3D](https://unity3d.com/kr)에서는 MonoBehavior의 생성자를 개발자가 손댈 수 없고 엔진이 관리하지만 Catdog Engine에서는 생성자에서 처리해야할 일을 이곳에서 처리하지 않는 것을 권장한다. 즉 생성자가 필요할 땐 생성자를 사용할 것.
 
 ### Update
 Behavior의 주요 동작을 여기서 프로그래밍한다. Behavior가 World로부터 소멸될 때까지 매 프레임마다 반복적으로 호출된다.
