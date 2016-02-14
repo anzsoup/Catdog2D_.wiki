@@ -66,7 +66,7 @@ Draw 로직
 #### Owner
 해당 컴포넌트를 소유하고 있는 `Behavior`를 참조할 때에는 `Owner` 속성을 이용한다.
 
-## GetComponent<T>()
+## GetComponent
 `Behavior`의 `GetComponent<T>()`메소드를 사용하면 해당 타입의 컴포넌트를 검색할 수 있다.
 
 * `GetComponent<T>()` : 가장먼저 검색된 컴포넌트 하나를 반환한다. 검색된 컴포넌트가 없으면 null을 반환한다.
