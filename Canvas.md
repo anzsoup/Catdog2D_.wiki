@@ -16,15 +16,14 @@ namespace MyGame
 
 		public MyScreen()
 		{
+			// 캔버스 등록
+			SetCanvas(canvas);
 			canvas = new Canvas();
 		}
 
 		public override void LoadContent() 
 		{
 			base.LoadContent();
-
-			// 캔버스 등록
-			SetCanvas(canvas);
 		}
 	}
 }
