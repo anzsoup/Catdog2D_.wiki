@@ -101,14 +101,14 @@ namespace MyGame
 		{
 			// World 인스턴스 생성
 			world = new World(this);
+
+			// 스크린에 World를 등록한다.
+			SetWorld(world);
 		}
 
 		public override void LoadContent() 
 		{
 			base.LoadContent();
-
-			// 스크린에 World를 등록한다.
-			SetWorld(world);
 
 			// 빈 오브젝트 생성
 			EmptyObject emptyObject = new EmptyObject();
