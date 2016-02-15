@@ -36,9 +36,6 @@ public override void LoadContent()
 {
 	base.LoadContent();
 
-	// 캔버스 등록
-	SetCanvas(canvas);
-
 	// 버튼 추가
 	Button button = new Button(this);
 	canvas.Add(button);
