@@ -22,14 +22,14 @@ namespace MyGame
 		{
 			// World 인스턴스 생성
 			world = new World(this);
+
+			// 스크린에 World를 등록한다.
+			SetWorld(world);
 		}
 
 		public override void LoadContent() 
 		{
 			base.LoadContent();
-
-			// 스크린에 World를 등록한다.
-			SetWorld(world);
 		}
 
 		public override void Update(GameTime gameTime) 
@@ -50,9 +50,6 @@ namespace MyGame
 public override void LoadContent() 
 {
 	base.LoadContent();
-
-	// 스크린에 World를 등록한다.
-	SetWorld(world);
 
 	// MyObject를 하나 생성하여 World에 추가한다.
 	Behavior myObject = new MyObject();
