@@ -30,15 +30,14 @@ public class MyScreen : GameScreen
 
 	public MyScreen()
 	{
+		// 캔버스 등록
 		canvas = new Canvas();
+		SetCanvas(canvas);
 	}
 
 	public override void LoadContent() 
 	{
 		base.LoadContent();
-
-		// 캔버스 등록
-		SetCanvas(canvas);
 
 		// 버튼 추가
 		Button button = new Button(this);
@@ -100,19 +99,18 @@ namespace MyGame
 
 		public MyScreen()
 		{
+			// 월드 등록
 			world = new World();
+			SetWorld(world);
+
+			// 캔버스 등록
 			canvas = new Canvas();
+			SetCanvas(canvas);
 		}
 
 		public override void LoadContent() 
 		{
 			base.LoadContent();
-
-			// 월드 등록
-			SetWorld(world);
-
-			// 캔버스 등록
-			SetCanvas(canvas);
 
 			// SpriteRenderer를 갖는 오브젝트 추가
 			Behavior myObject = new EmptyObject();
